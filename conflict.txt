@@ -1,1 +1,5 @@
+ HEAD
 Changed by master branch 
+
+Changed by conflict-demo 
+ conflict-demo
